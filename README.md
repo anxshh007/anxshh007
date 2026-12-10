@@ -215,7 +215,7 @@ An automated eligibility auditor. Point it at a scholarship, internship or hacka
 <a href="mailto:angshumanbhagat414@gmail.com"><img src="https://img.shields.io/badge/Email-F56217?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://linkedin.com/in/angshuman-bhagat-profilevisit"><img src="https://img.shields.io/badge/LinkedIn-0B486B?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://anxshh007.github.io"><img src="https://img.shields.io/badge/Portfolio-FFD194?style=for-the-badge&logo=googlechrome&logoColor=0B486B" /></a>
-<a href="https://instagram.com/anx.sh_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://www.instagram.com/anxshh007/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 <a href="https://github.com/anxshh007"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
